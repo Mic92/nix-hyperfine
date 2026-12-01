@@ -56,6 +56,7 @@ ignore = [
     "PLR2004",  # magic value used in comparison
     "S607",  # subprocess with partial executable path
     "D101",  # missing docstring in public class
+    "CPY001",  # no per-file copyright notices
 ]
 
 [tool.ruff.format]

@@ -34,10 +34,7 @@ python.pkgs.buildPythonApplication {
 
   dependencies = [ ];
 
-  # Use pytestCheckPhase which handles the test execution
-  # Additional flags can be specified here if needed
-  # Base configuration is in pyproject.toml
-  pytestFlagsArray = [
+  pytestFlags = [
     "-s" # No capture, show print output
   ];
 
